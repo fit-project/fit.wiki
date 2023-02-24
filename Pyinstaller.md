@@ -13,11 +13,11 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 * **From command promt type:**
 ```
-pyinstaller ./pyinstaller/windows/fit-console.spec
+pyinstaller --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windows/build ./pyinstaller/windows/fit-console.spec
 ```
 **or**
 ```
-pyinstaller ./pyinstaller/windows/fit-no-console.spec
+pyinstaller --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windows/build ./pyinstaller/windows/fit-no-console.spec
 ```
 
 * **Copy asset directory in the dist dir:**
