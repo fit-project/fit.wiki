@@ -31,11 +31,11 @@ cd pyinstaller/windows/dist/; ./fit.exe
 
 * **If you don't use _spec_ file:**
 ```
-pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/ --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./pyinstaller/windows/hooks --icon=../icon.png --specpath=./pyinstaller/windows/ --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windows/build fit.py
 ```
 **or**
 ```
-pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/  --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./pyinstaller/windows/hooks --icon=../icon.png --specpath=./pyinstaller/windows/  --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windows/build fit.py
 ```
 
 
