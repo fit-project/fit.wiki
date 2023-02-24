@@ -13,11 +13,11 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 * **From command promt launch:**
 ```
-$ pyinstaller .\pynstaller\windows\fit-console.spec
+$ pyinstaller .\pyinstaller\windows\fit-console.spec
 ```
 **or**
 ```
-$ pyinstaller .\pynstaller\windows\fit-no-console.spec
+$ pyinstaller .\pyinstaller\windows\fit-no-console.spec
 ```
 
 * **Copy asset directory in the dist dir:**
