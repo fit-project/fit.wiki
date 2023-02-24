@@ -4,7 +4,7 @@ This is a brief guide to explain our steps to make a binary file from fit.py. Fo
 Make sure you have installed **FIT** on your development machine as explained in the fit [repository](https://github.com/fit-project/fit/)
 
 ## Windows
-Below you find are the steps taken to create an executable on windows 11.
+Below you find are the steps taken to create an executable on windows 11 whit [Git Bash](https://gitforwindows.org/).
 
 * **First you need to install pyinstaller in your poetry virtualenvs. To do this, just to type the command** `poetry add pyinstaller`.
 Currently (_version 5.8.0_)  it's possible after the command you receive the following error. To resolve it just replace the python property in the _pyproject.toml_ file from `python = "^3.9"` to `python = ">=3.9,<3.12"`.
