@@ -1,4 +1,4 @@
-This is a brief guide to explain our step to make a binary file from fit.py.
+This is a brief guide to explain our steps to make a binary file from fit.py.
 
 ### **Prerequisites**
 Make sure you have installed **FIT** on your development machine as explained in the fit [repository](https://github.com/fit-project/fit/)
