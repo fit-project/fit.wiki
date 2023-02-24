@@ -1,4 +1,4 @@
-This is a brief guide to explain our steps to make a binary file from fit.py.
+This is a brief guide to explain our steps to make a binary file from fit.py. For more information about pyinstaller go [here](https://pyinstaller.org/en/stable/)
 
 ## **Prerequisites**
 Make sure you have installed **FIT** on your development machine as explained in the fit [repository](https://github.com/fit-project/fit/)
