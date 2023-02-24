@@ -22,7 +22,7 @@ pyinstaller ./pyinstaller/windows/fit-no-console.spec
 
 * **Copy asset directory in the dist dir:**
 ```
-cp -r asset/ pyinstaller/windows/dist/
+cp -r asset/ pyinstaller/windows/dist/asset
 ```
 * **Go to dist dir and launch fit:**
 ```
