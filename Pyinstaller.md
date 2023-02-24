@@ -11,4 +11,12 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 ![image](https://user-images.githubusercontent.com/1495067/221174286-bfa63598-a50d-44dd-b697-aab10b65c8ec.png)
 
-* **From command promt launch ** `pyinstaller .\pynstaller\windows\fit-console.spec` or `pyinstaller .\pynstaller\windows\fit-no-console.spec`
+* **From command promt launch **
+```
+pyinstaller .\pynstaller\windows\fit-console.spec
+```
+**or**
+```
+pyinstaller .\pynstaller\windows\fit-no-console.spec
+```
+
