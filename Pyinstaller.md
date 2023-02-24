@@ -6,7 +6,7 @@ Make sure you have installed **FIT** on your development machine as explained in
 ## Windows
 Below you find are the steps taken to create an executable on windows 11.
 
-* **First you need to install pyinstaller in your poetry virtualenvs. To do this, just to type the command `poetry add pyinstaller`.**
+* **First you need to install pyinstaller in your poetry virtualenvs. To do this, just to type the command** `poetry add pyinstaller`.
 Currently (_version 5.8.0_)  it's possible after the command you receive the following error. To resolve it just replace the python property in the _pyproject.toml_ file from `python = "^3.9"` to `python = ">=3.9,<3.12"`.
 
 ![image](https://user-images.githubusercontent.com/1495067/221174286-bfa63598-a50d-44dd-b697-aab10b65c8ec.png)
