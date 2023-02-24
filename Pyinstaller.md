@@ -11,7 +11,7 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 ![image](https://user-images.githubusercontent.com/1495067/221174286-bfa63598-a50d-44dd-b697-aab10b65c8ec.png)
 
-* **From command promt launch**
+* **From command promt launch:**
 ```
 pyinstaller .\pynstaller\windows\fit-console.spec
 ```
@@ -19,4 +19,13 @@ pyinstaller .\pynstaller\windows\fit-console.spec
 ```
 pyinstaller .\pynstaller\windows\fit-no-console.spec
 ```
-* **If you don't use _.spec _file**
+* **If you don't use _spec_ file:**
+```
+pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/ --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+```
+**or**
+```
+pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/  --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+```
+
+
