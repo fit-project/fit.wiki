@@ -13,10 +13,12 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 * **From command promt type:**
 ```
+$ poetry shell
 $ pyinstaller .\pyinstaller\windows\fit-console.spec
 ```
 **or**
 ```
+$ poetry shell
 $ pyinstaller .\pyinstaller\windows\fit-no-console.spec
 ```
 
@@ -32,10 +34,12 @@ $ ./fit.exe
 
 * **If you don't use _spec_ file:**
 ```
+$ poetry shell
 $ pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/ --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
 ```
 **or**
 ```
+$ poetry shell
 $ pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/  --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
 ```
 
