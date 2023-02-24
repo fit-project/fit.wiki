@@ -13,19 +13,30 @@ Currently (_version 5.8.0_)  it's possible after the command you receive the fol
 
 * **From command promt launch:**
 ```
-pyinstaller .\pynstaller\windows\fit-console.spec
+$ pyinstaller .\pynstaller\windows\fit-console.spec
 ```
 **or**
 ```
-pyinstaller .\pynstaller\windows\fit-no-console.spec
+$ pyinstaller .\pynstaller\windows\fit-no-console.spec
 ```
+
+* **Copy asset directory in the dist dir:**
+```
+$ cp -r asset/ pyinstaller/windows/dist/
+```
+* **Go to dist dir and launch fit:**
+```
+$ cd pyinstaller/windows/dist/
+$ ./fit.exe
+```
+
 * **If you don't use _spec_ file:**
 ```
-pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/ --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+$ pyinstaller --noconfirm --onefile --console --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/ --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
 ```
 **or**
 ```
-pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/  --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
+$ pyinstaller --noconfirm --onefile --windowed --clean --additional-hooks-dir=./installer/windows/hooks --icon=../icon.png --specpath=./installer/windows/  --distpath=./installer/windows/dist --workpath=./installer/windows/build fit.py
 ```
 
 
