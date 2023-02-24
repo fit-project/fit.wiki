@@ -19,4 +19,4 @@ pyinstaller .\pynstaller\windows\fit-console.spec
 ```
 pyinstaller .\pynstaller\windows\fit-no-console.spec
 ```
-
+* **If you don't use _.spec _file**
