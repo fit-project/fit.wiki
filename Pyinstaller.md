@@ -23,6 +23,7 @@ pyinstaller --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windo
 * **Copy asset directory in the dist dir:**
 ```
 cp -r asset/ pyinstaller/windows/dist/asset
+cp -r whois/ pyinstaller/windows/dist/whois
 ```
 * **Go to dist dir and launch fit:**
 ```
