@@ -20,7 +20,7 @@ pyinstaller --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windo
 pyinstaller --distpath=./pyinstaller/windows/dist --workpath=./pyinstaller/windows/build ./pyinstaller/windows/fit-no-console.spec
 ```
 
-* **Copy asset directory in the dist dir:**
+* **Copy asset and whois directories in the dist dir:**
 ```
 cp -r asset/ pyinstaller/windows/dist/asset
 cp -r whois/ pyinstaller/windows/dist/whois
