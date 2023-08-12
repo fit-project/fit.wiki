@@ -1,12 +1,12 @@
-I did these steps to install FIT on Kali Linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
+<br>To run FIT on Kali Linux inside Virtualbox (7.0) where python 3.11 was already installed, I did do the following steps.<br>
 
-# Check Kali version
+# 1. Check Kali version
 ```
 $ lsb_release -r
 No LSB modules are available.
 Release:        2023.3
 ```
-# Install Visual Studio Code
+# 2. Install Visual Studio Code
 To install Visual Studio Code I followed the steps outlined in this [guide](https://code.visualstudio.com/docs/setup/linux) as shown below:
 ```
 $ sudo apt-get install wget gpg
@@ -17,8 +17,7 @@ $ sudo apt install apt-transport-https
 $ sudo apt update
 $ sudo apt install code
 ```
-
-# Install Python 3.9
+# 3. Install Python 3.9
 ## Install dependencies
 I installed all these packages because at first builds I had the problems with different dependencies (eg. lzma, sqlite, openssl)
 ```
@@ -42,7 +41,8 @@ $ sudo make altinstall
 ```
 **NB1:** `--enable-optimizations` I found more info about this option [here](https://stackoverflow.com/questions/41405728/what-does-enable-optimizations-do-while-compiling-python)<br>
 **NB2:** `make altinstall` is used to prevent replacing the default python binary file /usr/bin/python.
-# Install FIT
+
+# 4. Install FIT
 ## Cloning repository and create virtualenvs with Poetry and python 3.9.<br>
 ```
 $ git clone git@github.com:zitelog/fit.git fit
