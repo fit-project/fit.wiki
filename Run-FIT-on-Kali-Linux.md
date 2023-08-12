@@ -39,7 +39,7 @@ $ cd Python-3.9.0
 $ sudo ./configure --enable-optimizations
 $ sudo make altinstall
 ```
-**NB1:** `--enable-optimizations` I found more info about this option [here](https://stackoverflow.com/questions/41405728/what-does-enable-optimizations-do-while-compiling-python)<br>
+**NB1:** `--enable-optimizations` Find more info [here](https://stackoverflow.com/questions/41405728/what-does-enable-optimizations-do-while-compiling-python)<br>
 **NB2:** `make altinstall` is used to prevent replacing the default python binary file /usr/bin/python.
 
 # 4. Install FIT
