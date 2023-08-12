@@ -1,6 +1,6 @@
 I did these steps to install FIT on Kali Linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
 
-### Check kali version
+# Check kali version
 ```
 $ lsb_release -r                                                                                                                                                                                                                     130 ⨯
 No LSB modules are available.
