@@ -1,4 +1,4 @@
-I did these steps to install python 3.9 on Kali linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
+I did these steps to install FIT on Kali Linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
 
 ### Check kali version
 ```
