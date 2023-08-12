@@ -1,4 +1,4 @@
-<br>To run FIT on Kali Linux inside Virtualbox (7.0) where python 3.11 was already installed, I did do the following steps.<br>
+<br>To run FIT on [Kali Linux](https://www.kali.org/) inside Virtualbox (7.0) where python 3.11 was already installed, I did do the following steps.<br>
 
 # 1. Check Kali version
 ```
