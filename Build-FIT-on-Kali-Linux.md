@@ -57,7 +57,7 @@ $ poetry install
 $ poetry run python fit.py
 ```
 # Qt plugin "xcb" error
-When I have run FIT the first time it shows:
+When I ran FIT for the first time I got this error:
 
 <blockquote>
 ```
@@ -70,9 +70,9 @@ When I have run FIT the first time it shows:
 ```
 </blockquote>
 
-Googling this error I found several solutions. 
+Googling this error and I found several solutions. 
 
-* The first thing I did was enable QT Plugins debugging.
+* The first thing I enabled QT Plugins debugging.
 
 ```
 $ export QT_DEBUG_PLUGINS=1
