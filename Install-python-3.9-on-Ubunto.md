@@ -1,13 +1,13 @@
 I did these steps to install python 3.9 on Kali linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
 
-### Check version
+### Check kali version
 ```
 $ lsb_release -r                                                                                                                                                                                                                     130 ⨯
 No LSB modules are available.
 Release:        2023.3
 ```
 ### Install dependencies
-* I installed all these packages because at first builds I had the problems with different dependencies (eg. lzma, sqlite, openssl)
+I installed all these packages because at first builds I had the problems with different dependencies (eg. lzma, sqlite, openssl)
 ```
 $ sudo apt build-dep python3          
 $ sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
@@ -30,22 +30,48 @@ $ sudo make altinstall
 **NB1:** `--enable-optimizations` I found more info about this option [here](https://stackoverflow.com/questions/41405728/what-does-enable-optimizations-do-while-compiling-python)<br>
 **NB2:** `make altinstall` is used to prevent replacing the default python binary file /usr/bin/python.
 
-### Cloning repository, create virtualenvs with Poetry and python 3.9
+### Cloning repository, create virtualenvs with Poetry and python 3.9.<br>
+
 ```
 $ git clone git@github.com:zitelog/fit.git fit
+$ cd fit
+$ sudo apt-get python3-poetry 
 $ poetry env use $(which python3.9)
 ```
+**NB:** `sudo apt-get python3-poetry` I installed Poetry directly with apt-get
 
 ### Install and run FIT
 ```
 $ poetry install
 $ poetry run python fit.py
 ```
-### Qt plugin "xcb" problem 
-After When I run this project it shows:
+### Qt plugin "xcb" error
+When I run FIT the first time it shows:
 
-This application failed to start because it could not find or load the Qt platform plugin "xcb".
+<blockquote>
+```
+  <p>This application failed to start because it could not find or load the Qt platform plugin "xcb".</p>
+  
+  <p>Available platform plugins are: linuxfb, minimal, offscreen, xcb.</p>
+  
+  <p>Reinstalling the application may fix this problem. 
+  Aborted (core dumped)</p>
+```
+</blockquote>
 
-Available platform plugins are: linuxfb, minimal, offscreen, xcb.
+Googling this error I found several solutions. 
 
-Reinstalling the application may fix this problem. Aborted (core dumped)
+* The first thing I did was enable QT Plugins debugging.
+
+```
+$ export QT_DEBUG_PLUGINS=1
+```
+* After that I have tried to install/reinstall these packages at different times
+```
+$ sudo apt-get --reinstall install libqt5dbus5 libqt5widgets5 libqt5network5 libqt5gui5 libqt5core5a libxcb-xinerama0 libqt5x11extras5 libqt5x11extras5-dev libxcb-xinput0 libxcb-cursor0
+```
+* Finally I also tried to make this symbolic link
+```
+$ sudo ln -sf /usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/ /usr/bin/
+```
+**I don't know exactly which of these tests made a solution, but I solved the error. In a future installation I will try to understand better!**
