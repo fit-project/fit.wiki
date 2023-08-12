@@ -58,6 +58,7 @@ $ poetry sell
 $ $(which  python) fit.py #Run with user privileges
 $ sudo env QTWEBENGINE_DISABLE_SANDBOX=1 $(which  python) fit.py #Run with root privileges
 ```
+**NB:** If you use `sudo` to run FIT you need to set your user "_Documents_" as Case folder. As shown in the screenshot below
 # Qt plugin "xcb" error
 When I ran FIT for the first time I got this error:
 
