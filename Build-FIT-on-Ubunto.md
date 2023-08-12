@@ -1,12 +1,24 @@
 I did these steps to install FIT on Kali Linux Release: 2023.3 installed on Virtualbox 7.0 where a newer python version was already present.
 
-# Check kali version
+# Check Kali version
 ```
-$ lsb_release -r                                                                                                                                                                                                                     130 ⨯
+$ lsb_release -r
 No LSB modules are available.
 Release:        2023.3
 ```
-#Install Python 3.9
+# Install Visual Studio Code
+To install Visual Studio Code I followed the steps outlined in this [guide](https://code.visualstudio.com/docs/setup/linux) as shown below:
+```
+$ sudo apt-get install wget gpg
+$ sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
+$ sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+$ rm -f packages.microsoft.gpg
+$ sudo apt install apt-transport-https
+$ sudo apt update
+$ sudo apt install code
+```
+
+# Install Python 3.9
 ## Install dependencies
 I installed all these packages because at first builds I had the problems with different dependencies (eg. lzma, sqlite, openssl)
 ```
@@ -30,9 +42,8 @@ $ sudo make altinstall
 ```
 **NB1:** `--enable-optimizations` I found more info about this option [here](https://stackoverflow.com/questions/41405728/what-does-enable-optimizations-do-while-compiling-python)<br>
 **NB2:** `make altinstall` is used to prevent replacing the default python binary file /usr/bin/python.
-
-### Cloning repository, create virtualenvs with Poetry and python 3.9.<br>
-
+# Install FIT
+## Cloning repository and create virtualenvs with Poetry and python 3.9.<br>
 ```
 $ git clone git@github.com:zitelog/fit.git fit
 $ cd fit
@@ -40,13 +51,12 @@ $ sudo apt-get python3-poetry
 $ poetry env use $(which python3.9)
 ```
 **NB:** `sudo apt-get python3-poetry` I installed Poetry directly with apt-get
-
-### Install and run FIT
+## Install requirements with Poetry and run FIT
 ```
 $ poetry install
 $ poetry run python fit.py
 ```
-### Qt plugin "xcb" error
+# Qt plugin "xcb" error
 When I run FIT the first time it shows:
 
 <blockquote>
