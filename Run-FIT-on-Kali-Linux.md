@@ -17,7 +17,7 @@ $ sudo apt install apt-transport-https
 $ sudo apt update
 $ sudo apt install code
 ```
-# 3. Install Python 3.9
+# 3. Install Python 3.11 by Pyenv
 ## Install dependencies
 I installed all these packages because at first builds I had the problems with different dependencies (eg. lzma, sqlite, openssl)
 ```
@@ -45,7 +45,7 @@ $ sudo make altinstall
 # 4. Install FIT
 ## Cloning repository and create virtualenvs with Poetry and python 3.9.<br>
 ```
-$ git clone git@github.com:zitelog/fit.git fit
+$ git clone https://github.com/fit-project/fit.git
 $ cd fit
 $ sudo apt-get python3-poetry 
 $ poetry env use $(which python3.9)
@@ -54,7 +54,7 @@ $ poetry env use $(which python3.9)
 ## Install requirements with Poetry and run FIT
 ```
 $ poetry install
-$ poetry sell
+$ poetry shell
 $ $(which  python) fit.py #Run with user privileges
 $ sudo env QTWEBENGINE_DISABLE_SANDBOX=1 $(which  python) fit.py #Run with root privileges
 ```
