@@ -1,4 +1,4 @@
-Since version 2 of FIT we have been using[Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) for screen video and audio recording. However, each operating system handles speaker audio in its own way, so to record audio you need to install third-party software in particular: 
+Since version 2 of FIT we have been using [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) for screen video and audio recording. However, each operating system handles speaker audio in its own way, so to record audio you need to install third-party software in particular: 
 1. [VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/) to handle speaker driver (currently, a free version is available for both Windows and Mac)
 2. [FFmpeg](https://ffmpeg.org/) used to join the recorded audio and video files.
 
