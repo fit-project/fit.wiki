@@ -3,4 +3,4 @@ From version 2 of FIT, [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index
 # Install VB-CABLE
 # Uninstall VB-CABLE
 ## On MAC
-## On MAC
+## On Windows
