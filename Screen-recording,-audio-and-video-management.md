@@ -1,8 +1,8 @@
 Since the version 2 of FIT we have been using [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) for screen video and audio recording. However, each OS handles speakers in its own way, so to record audio in the homogeneous way you need to install third-party software, in particular: 
-1. [VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/) to handle speaker driver (currently, a free version is available for both Windows and Mac)
+1. [VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/) to handle speaker driver (currently, a free version is available for both Windows and Mac);
 2. [FFmpeg](https://ffmpeg.org/) used to join the recorded audio and video files.
 
-Below are the steps to install/uninstall and configure these software
+Below are the steps to install/uninstall and configure these software.
 
 # Install VB-CABLE
 # Uninstall VB-CABLE
