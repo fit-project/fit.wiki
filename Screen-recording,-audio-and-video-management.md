@@ -13,7 +13,7 @@ Run the script below created by @remarkablemark
 
 `sudo /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/remarkablemark/vb-cable-uninstall-macos/master/uninstall.sh)"`
 
-### Manual way (copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/))
+### Manual way*
 
 1. Delete the _VBCable.driver_ directory from the _/Library/Audio/Plug-Ins/HAL/_ directory:
 
@@ -38,4 +38,6 @@ Run the script below created by @remarkablemark
 6. Delete the _com.vbaudio.vbcableagent.plist_ file from the _/Library/LaunchDaemons/_ directory:
 
 `sudo rm -rf /Library/LaunchDaemons/com.vbaudio.vbcableagent.plist`
+
+***copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/)**
 ## 2.2 On Windows
