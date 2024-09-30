@@ -4,7 +4,7 @@ Since the version 2 of FIT we have been using [Qt Multimedia](https://doc.qt.io/
 
 Below are the steps to install/uninstall and configure these software.
 
-# Install VB-CABLE
-# Uninstall VB-CABLE
-## On MAC
-## On Windows
+# 1 Install VB-CABLE
+# 2 Uninstall VB-CABLE
+## 2.1 On MAC
+## 2.2 On Windows
