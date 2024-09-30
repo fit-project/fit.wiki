@@ -8,4 +8,34 @@ Below are the steps to install/uninstall and configure these software.
 To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-audio.com/Cable/) download the package according to your OS and follow the instructions.
 # 2 Uninstall VB-CABLE
 ## 2.1 On MAC
+### Automatic way
+Run the script below created by @remarkablemark
+
+`sudo /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/remarkablemark/vb-cable-uninstall-macos/master/uninstall.sh)"`
+
+### Manual way (copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/))
+
+1. Delete the _VBCable.driver_ directory from the _/Library/Audio/Plug-Ins/HAL/_ directory:
+
+`sudo rm -rf /Library/Audio/Plug-Ins/HAL/VBCable.driver/`
+
+2. Verify the directory is no longer there:
+
+`find /Library/Audio/Plug-Ins/HAL/ -type d -iname 'vbcable*' -maxdepth 1`
+
+3. Delete the _VB-CABLE Control Panel.app_ file from the _/Applications/VB-Audio/_ directory:
+
+`rm '/Applications/VB-Audio/VB-CABLE Control Panel.app'`
+
+4. **OR** delete the entire _/Applications/VB-Audio/_ directory: 
+
+`rm -rf /Applications/VB-Audio/`
+
+5. Delete the _com.vbaudio.vbcable.plist_ file from the _/Library/Preferences/_ directory:
+
+`sudo rm -rf /Library/Preferences/com.vbaudio.vbcable.plist`
+
+6. Delete the _com.vbaudio.vbcableagent.plist_ file from the _/Library/LaunchDaemons/_ directory:
+
+`sudo rm -rf /Library/LaunchDaemons/com.vbaudio.vbcableagent.plist`
 ## 2.2 On Windows
