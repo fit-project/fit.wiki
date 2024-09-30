@@ -9,7 +9,7 @@ To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-aud
 # 2 Uninstall VB-CABLE
 ## 2.1 On MAC
 ### Automatic way
-Run the script below created by @remarkablemark
+Run the script below created by [@remarkablemark](https://github.com/remarkablemark/vb-cable-uninstall-macos)
 
 `sudo /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/remarkablemark/vb-cable-uninstall-macos/master/uninstall.sh)"`
 
@@ -39,5 +39,5 @@ Run the script below created by @remarkablemark
 
 `sudo rm -rf /Library/LaunchDaemons/com.vbaudio.vbcableagent.plist`
 
-***copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/)**
+***Copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/)**
 ## 2.2 On Windows
