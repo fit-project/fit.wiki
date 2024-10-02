@@ -11,10 +11,12 @@ To install the FFmpeg go to [ffmpeg.org](https://www.ffmpeg.org/download.html) d
 To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-audio.com/Cable/) download the package according to your OS and follow the instructions.
 ## 3 Set VB-CABLE as main output speaker
 ### 3.1 On Windows 11
-
-
-
 [![IMAGE](https://github.com/user-attachments/assets/595fe484-26dd-4402-a2a3-922e583dadbb)](https://www.youtube.com/watch?v=e9ftyvtICW8 "Set VB-CABLE as main output speaker on Windows 11")
+
+### 3.1 On macOS
+[![IMAGE](https://github.com/user-attachments/assets/595fe484-26dd-4402-a2a3-922e583dadbb)](https://www.youtube.com/watch?v=IV_Cu6eFpXY "Set VB-CABLE as main output speaker on Windows 11")
+
+
 ## 4 Uninstall VB-CABLE on macOS
 ### Automatic way
 Run the script below created by [@remarkablemark](https://github.com/remarkablemark/vb-cable-uninstall-macos)
