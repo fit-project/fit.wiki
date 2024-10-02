@@ -9,7 +9,8 @@ Below are the steps to install/uninstall and configure these software.
 To install the FFmpeg go to [ffmpeg.org](https://www.ffmpeg.org/download.html) download the package according to your OS and follow the instructions.
 ## 2 Install VB-CABLE
 To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-audio.com/Cable/) download the package according to your OS and follow the instructions.
-
+## 3 Set VB-CABLE as main output speaker
+### 3.1 On Windows 11
 ## 4 Uninstall VB-CABLE On MAC
 ### Automatic way
 Run the script below created by [@remarkablemark](https://github.com/remarkablemark/vb-cable-uninstall-macos)
