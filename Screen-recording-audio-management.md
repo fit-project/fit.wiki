@@ -17,8 +17,8 @@ When you enable VB-CABLE, you won't hear the audio output from your speakers or 
 
 <table style="border: 0px;">
 <tr>
-<th>**Windows 11**</th>
-<th>**macOS**</th>
+<th>Windows 11</th>
+<th>macOS</th>
 </tr>
 <tr>
 <td>
