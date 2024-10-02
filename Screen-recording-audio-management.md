@@ -13,7 +13,7 @@ To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-aud
 
 **Don't worry if when you activate VB-CABLE you don't hear the audio, it means it's working.**
 
-When you enable VB-CABLE, you won't hear the audio output from your speakers or headphones, as the audio is being sent to a virtual cable instead of your usual output device. In case you want to monitor or hear the sound again, you can configure a "listening" device or check the routing settings within your sound control panel. But yes, the absence of sound in this case typically means it’s functioning correctly, directing the audio to the virtual destination.<br>
+When you enable VB-CABLE, you won't hear the audio output from your speakers or headphones, as the audio is being sent to a virtual cable instead of your usual output device. In case you want to monitor or hear the sound again, you can configure a "listening" device or check the routing settings within your sound control panel.<br>
 
 <table style="border: 0px;">
 <tr>
