@@ -4,10 +4,12 @@ Since the version 2 of FIT we have been using [Qt Multimedia](https://doc.qt.io/
 
 Below are the steps to install/uninstall and configure these software.
 
-# 1 Install VB-CABLE
+# 1 Install FFmpeg
+# 2 Uninstall FFmpeg
+# 3 Install VB-CABLE
 To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-audio.com/Cable/) download the package according to your OS and follow the instructions.
-# 2 Uninstall VB-CABLE
-## 2.1 On MAC
+# 4 Uninstall VB-CABLE
+## 4.1 On MAC
 ### Automatic way
 Run the script below created by [@remarkablemark](https://github.com/remarkablemark/vb-cable-uninstall-macos)
 
@@ -40,4 +42,4 @@ Run the script below created by [@remarkablemark](https://github.com/remarkablem
 `sudo rm -rf /Library/LaunchDaemons/com.vbaudio.vbcableagent.plist`
 
 ***Copied from [remarkablemark.org](https://remarkablemark.org/blog/2020/12/31/uninstall-vb-cable-mac/)**
-## 2.2 On Windows
+## 4.2 On Windows
