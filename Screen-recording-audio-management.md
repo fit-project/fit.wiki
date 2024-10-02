@@ -20,7 +20,7 @@ To install the VB-CABLE virtual audio device go to [vb-audio.com](https://vb-aud
 <a href="https://www.youtube.com/watch?v=e9ftyvtICW8"><img src="https://github.com/user-attachments/assets/595fe484-26dd-4402-a2a3-922e583dadbb" alt="Set VB-CABLE as main output speaker on Windows 11" ></img></a>
 </td>
 <td>
-<a href="https://www.youtube.com/watch?v=IV_Cu6eFpXY"><img src="https://github.com/user-attachments/assets/595fe484-26dd-4402-a2a3-922e583dadbb" alt="Set VB-CABLE as main output speaker on macOS" ></img></a>
+<a href="https://www.youtube.com/watch?v=IV_Cu6eFpXY"><img src="https://github.com/user-attachments/assets/9b5fe512-d61b-4014-827a-ad02b9bccc77" alt="Set VB-CABLE as main output speaker on macOS" ></img></a>
 </td>
 </tr>
 </table>
