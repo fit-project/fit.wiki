@@ -12,6 +12,8 @@ In case you have enabled two-factor authentication (2FA) for your e-mail account
 * [Virgilio](https://aiuto.virgilio.it/articolo/sicurezza/password-sicura-specifica-applicazioni-client/)
 * [Yahoo](https://help.yahoo.com/kb/SLN15241.html)
 * [Zoho](https://help.zoho.com/portal/en/kb/bigin/channels/email/articles/generate-an-app-specific-password)
+* [Aruba](https://guide.pec.it/gestione-account-pec/password/programmi-di-posta/come-generarla.aspx)
+
 # Video guide
 ### How to set Google password App to download emails from FIT
 [![IMAGE](https://github.com/fit-project/fit/assets/1495067/1e912c29-b502-4c9c-b066-6c7b7ac6ba7a)](https://www.youtube.com/watch?v=jPcYIWCcG-A "How to set Google password App to download emails from FIT")
